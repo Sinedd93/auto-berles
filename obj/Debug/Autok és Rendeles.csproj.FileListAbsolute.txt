@@ -1,7 +1,0 @@
-C:\Users\sined\source\repos\Games\Autok és Rendeles\bin\Debug\Autok és Rendeles.exe.config
-C:\Users\sined\source\repos\Games\Autok és Rendeles\bin\Debug\Autok és Rendeles.exe
-C:\Users\sined\source\repos\Games\Autok és Rendeles\bin\Debug\Autok és Rendeles.pdb
-C:\Users\sined\source\repos\Games\Autok és Rendeles\obj\Debug\Autok és Rendeles.csproj.AssemblyReference.cache
-C:\Users\sined\source\repos\Games\Autok és Rendeles\obj\Debug\Autok és Rendeles.csproj.CoreCompileInputs.cache
-C:\Users\sined\source\repos\Games\Autok és Rendeles\obj\Debug\Autok és Rendeles.exe
-C:\Users\sined\source\repos\Games\Autok és Rendeles\obj\Debug\Autok és Rendeles.pdb
